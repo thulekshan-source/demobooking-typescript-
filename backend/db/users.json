@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1777893075557,
+    "name": "dilujan",
+    "email": "dilujan@2005gmail.com",
+    "password": "$2b$10$yXWM0jsk9LhnM3c3tPg/UO4rijBXXrCFe./iMT6FZVPy/MU4uMl5K",
+    "role": "customer"
+  },
+  {
+    "id": 1777893183309,
+    "name": "varshini",
+    "email": "varshini@gmail.com",
+    "password": "$2b$10$EUDvuBsW9NCMYHBohmKrhuMoICahknRHDf.SxmuAYZeH6tDZBuag.",
+    "role": "admin"
+  },
+  {
+    "id": 1777893323631,
+    "name": "thulekshan",
+    "email": "kirupairasa@2003gmail.com",
+    "password": "$2b$10$4G4PxlJQ4z85o3iw6jxZPuvR/Z4rmuKYBcmkd64b3kpKgctqrUYWK",
+    "role": "customer"
+  },
+  {
+    "id": 1777893360881,
+    "name": "thulekshan",
+    "email": "kirupairasathulekshan@2003gmail.com",
+    "password": "$2b$10$yDlaw0YOdeMaIDmubQC26elYNqnZCmymer6BQ4DfTG2dnnvo6mtdm",
+    "role": "customer"
+  },
+  {
+    "id": 1777951734827,
+    "name": "Test User",
+    "email": "test_1777951734525@example.com",
+    "password": "$2b$10$VvqDNNfTMv3khiOvJxo29es.1TiCFreHDHclvZZ5T56j.m75FHffO",
+    "role": "customer",
+    "createdAt": "2026-05-05T03:28:54.827Z"
+  }
+]
